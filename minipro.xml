@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="tests">
+
+<test name="Chrome">
+<parameter name="Browserss" value="chrome"></parameter>
+	<classes>
+	<class name="Maven_Bsics.Mini_Project_01"></class>
+	</classes>
+</test>
+
+<test name="Edge">
+<parameter name="Browserss" value="edge"></parameter>
+	<classes>
+	<class name="Maven_Bsics.Mini_Project_01"></class>
+	</classes>
+</test>	
+
+
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Maven_Bsics.Mini_Project_01"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
